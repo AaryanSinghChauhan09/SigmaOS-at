@@ -1,6 +1,6 @@
 # SigmaOS-at
 
-Accessibility tools for SigmaOS inspired by SigmaOS Linux
+Accessibility tools for SigmaOS SigmaOS-native component
 
 - **Category:** Utilities
 - **Engine:** accessibility
