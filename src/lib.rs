@@ -122,12 +122,14 @@ impl SigmaOSAccessibility {
     }
 
     fn seed_profiles(&mut self) {
-        let mut low_vision = AccessibilitySettings::default();
-        low_vision.magnifier = true;
-        low_vision.zoom = 200;
-        low_vision.large_text = true;
-        low_vision.high_contrast = true;
-        low_vision.reduced_motion = true;
+        let low_vision = AccessibilitySettings {
+            magnifier: true,
+            zoom: 200,
+            large_text: true,
+            high_contrast: true,
+            reduced_motion: true,
+            ..Default::default()
+        };
         self.profiles.insert(
             "low-vision".into(),
             AtProfile {
@@ -136,12 +138,14 @@ impl SigmaOSAccessibility {
             },
         );
 
-        let mut blind = AccessibilitySettings::default();
-        blind.screen_reader = true;
-        blind.keyboard_nav = true;
-        blind.sticky_keys = true;
-        blind.slow_keys = true;
-        blind.announce_typing = true;
+        let blind = AccessibilitySettings {
+            screen_reader: true,
+            keyboard_nav: true,
+            sticky_keys: true,
+            slow_keys: true,
+            announce_typing: true,
+            ..Default::default()
+        };
         self.profiles.insert(
             "screen-reader".into(),
             AtProfile {
@@ -150,11 +154,13 @@ impl SigmaOSAccessibility {
             },
         );
 
-        let mut motor = AccessibilitySettings::default();
-        motor.sticky_keys = true;
-        motor.slow_keys = true;
-        motor.bounce_keys = true;
-        motor.mouse_keys = true;
+        let motor = AccessibilitySettings {
+            sticky_keys: true,
+            slow_keys: true,
+            bounce_keys: true,
+            mouse_keys: true,
+            ..Default::default()
+        };
         self.profiles.insert(
             "motor".into(),
             AtProfile {
