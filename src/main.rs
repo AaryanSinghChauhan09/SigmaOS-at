@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-at — accessibility settings CLI.
 //!
 //! Usage:
