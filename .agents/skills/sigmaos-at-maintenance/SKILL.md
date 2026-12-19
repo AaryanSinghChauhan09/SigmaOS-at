@@ -1,6 +1,6 @@
 ---
 name: sigmaos-at-maintenance
-description: Maintain SigmaOS-at (system): Manages assistive-technology settings: screen-reader speech (rate/pitch/volume), screen magnifier zoom, high-contrast and colorblind display filters, sticky/repeat/bounce keys, reduced motion, keyboard navigation. Renders AT-SPI/GSettings-style config. JSON persistence.
+description: "Maintain SigmaOS-at (system): Manages assistive-technology settings: screen-reader speech (rate/pitch/volume), screen magnifier zoom, high-contrast and colorblind display filters, sticky/repeat/bounce keys, reduced motion, keyboard navigation. Renders AT-SPI/GSettings-style config. JSON persistence."
 ---
 
 # SigmaOS-at Maintenance & Parity Skill
