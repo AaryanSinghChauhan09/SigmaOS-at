@@ -7,7 +7,7 @@ description = "Manages assistive-technology settings: screen-reader speech (rate
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-at"]
 depends_on = []
 
 [maturity]
