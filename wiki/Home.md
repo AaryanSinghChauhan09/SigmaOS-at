@@ -4,7 +4,7 @@ Manages assistive-technology settings: screen-reader speech (rate/pitch/volume),
 
 ## Overview
 
-`SigmaOS-at` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-at` — Manages assistive-technology settings: screen-reader speech (rate/pitch/volume), screen magnifier zoom, high-contrast and colorblind display filters, sticky/repeat/bounce keys, reduced motion, keyboard navigation. Renders AT-SPI/GSettings-style config. JSON persistence. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
