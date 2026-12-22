@@ -4,7 +4,7 @@ Manages assistive-technology settings: screen-reader speech (rate/pitch/volume),
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-at`
 - **Maturity:** Implemented
 - **Language:** rust
 
